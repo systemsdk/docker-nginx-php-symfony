@@ -1,8 +1,8 @@
+# yaml-language-server: $schema=../schema.json
 # see https://symfony.com/doc/current/reference/configuration/framework.html
 framework:
     secret: '%env(APP_SECRET)%'
     csrf_protection: false
-    annotations: false
     http_method_override: false
     handle_all_throwables: true
     default_locale: '%locale%'

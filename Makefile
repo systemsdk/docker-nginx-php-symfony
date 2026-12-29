@@ -19,6 +19,9 @@ ERROR_ONLY_FOR_HOST = @printf "\033[33mThis command for host machine\033[39m\n"
 ifneq ($(INTERACTIVE), 1)
 	OPTION_T := -T
 endif
+ifeq ($(CIRCLECI), true)
+    OPTION_T += -e COLUMNS=120
+endif
 ifeq ($(GITLAB_CI), 1)
 	# Determine additional params for phpunit in order to generate coverage badge on GitLabCI side
 	PHPUNIT_OPTIONS := --coverage-text --colors=never
@@ -318,7 +321,7 @@ phpcs: ## Run PHP CodeSniffer checks
 	@make exec-bash cmd="./vendor/bin/phpcs --version && ./vendor/bin/phpcs --standard=PSR12 --colors -p src tests"
 
 ecs: ## Run Easy Coding Standard (ECS) checks
-	@make exec-bash cmd="./vendor/bin/ecs --version && ./vendor/bin/ecs --clear-cache check src tests"
+	@make exec-bash cmd="./vendor/bin/ecs --version && ./vendor/bin/ecs --clear-cache src tests"
 
 ecs-fix: ## Run Easy Coding Standard to automatically fix issues
 	@make exec-bash cmd="./vendor/bin/ecs --version && ./vendor/bin/ecs --clear-cache --fix check src tests"

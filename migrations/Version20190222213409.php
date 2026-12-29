@@ -52,7 +52,7 @@ CREATE TABLE scheduled_command (
     command VARCHAR(200) NOT NULL,
     arguments LONGTEXT DEFAULT NULL,
     cron_expression VARCHAR(200) DEFAULT NULL,
-    last_execution DATETIME DEFAULT NULL COMMENT '(DC2Type:datetime)',
+    last_execution DATETIME DEFAULT NULL,
     last_return_code INT DEFAULT NULL,
     log_file VARCHAR(150) DEFAULT NULL,
     priority INT NOT NULL,
@@ -63,7 +63,7 @@ CREATE TABLE scheduled_command (
     ping_back_failed_url VARCHAR(255) DEFAULT NULL,
     notes LONGTEXT NOT NULL,
     version INT DEFAULT 1 NOT NULL,
-    created_at DATETIME DEFAULT NULL COMMENT '(DC2Type:datetime)',
+    created_at DATETIME DEFAULT NULL,
     UNIQUE INDEX UNIQ_EA0DBC905E237E06 (name),
     PRIMARY KEY(id)
 ) DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci ENGINE = InnoDB

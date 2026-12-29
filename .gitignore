@@ -2,6 +2,7 @@
 .DS_Store
 npm-debug.log
 yarn-error.log
+/skills/
 
 ### PhpStorm / IntelliJ IDEA Shared Configs ###
 # 1. Personal editor state (changes frequently, causes merge conflicts)
@@ -32,7 +33,9 @@ reports/*
 /.env.local
 /.env.local.php
 /.env.*.local
-/config/secrets/prod/prod.decrypt.private.php
+/config/secrets/*/*.decrypt.private.php
+!/config/secrets/dev/dev.decrypt.private.php
+!/config/secrets/test/test.decrypt.private.php
 /public/bundles/
 /var/*
 !var/.gitkeep

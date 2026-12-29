@@ -18,10 +18,10 @@ A scalable Docker-based environment required to run Symfony (based on official p
 Note: We recommend using a Linux Ubuntu-based OS for the best experience.
 
 ## Components
-1. Nginx 1.29 - Web server and reverse proxy.
+1. Nginx 1.31 - Web server and reverse proxy.
 2. PHP 8.5 fpm - Main application runtime.
 3. MySQL 8 - Primary relational database.
-4. Symfony 7 - High-performance PHP framework.
+4. Symfony 8 - High-performance PHP framework.
 5. RabbitMQ 4 - Robust message broker for background jobs.
 6. Mailpit - Email testing tool (available in the development environment only).
 
@@ -44,7 +44,7 @@ Note: Enabled by default since Docker Desktop v4.22.
 ## Setting up the DEV environment
 1. You can clone this repository from GitHub or install via composer.
 
-   If you have installed composer, you can use the next cmd command:
+   If you have installed composer and want to install environment via composer you can use next cmd command:
    ```bash
    composer create-project systemsdk/docker-nginx-php-symfony example-app
    ```

@@ -9,7 +9,8 @@ To enhance productivity and code quality, navigate to `Settings` -> `Plugins` an
 * `PHP Annotations`: Enhanced support for PHP attributes and annotations.
 * `Php Inspections (EA Ultimate)`: A powerful static code analyzer for PHP (Paid plugin) or free plugin `Php Inspections (EA Extended)`.
 * `PHP Toolbox`: Provides enhanced autocompletion for various libraries.
-* `JetBrains AI Assistant`: AI-powered coding assistance.
+* `Air`: Agentic AI workspace for autonomous coding, refactoring and code review.
+* `JetBrains AI Assistant`: Inline cloud code completion and in-editor AI assistance.
 * `Symfony Plugin`: Deep integration with Symfony (Contains some paid features) ([Homepage](https://espend.de/phpstorm/plugin/symfony)).
 * `Rainbow Brackets`: Simplifies reading complex nested code.
 * `String Manipulation`: Powerful text manipulation tools.

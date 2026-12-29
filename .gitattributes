@@ -19,3 +19,5 @@ docs/postman/symfony.postman_collection.json binary
 tools/**/composer.lock linguist-generated=true -merge
 composer.lock linguist-generated=true -merge
 symfony.lock linguist-generated=true -merge
+config/reference.php linguist-generated=true -merge
+config/schema.json linguist-generated=true -merge
